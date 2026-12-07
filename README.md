@@ -1,3 +1,5 @@
-# Etch-a-sketch
+# etch-a-sketch
 
-This repository contains a simple starting point for an Etch-a-sketch project. Open `index.html` in a browser to see the basic page, which links to `script.js` for JavaScript functionality.
+the [odin project](https://www.theodinproject.com/lessons/foundations-etch-a-sketch) etch-a-sketch. a grid of squares that turn black when you hover over them, and you can pick the grid size (it starts at 100×100).
+
+open `index.html` in a browser.
